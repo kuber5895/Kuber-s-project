@@ -25,6 +25,3 @@
 | 18 | `Multi-Sequence Comparison Tool` | 1.48 KB | Multi-sequence comparison script |
 | 19 | `Restriction Enzyme & Fragment Analyzer` | 1012 B | Restriction site & fragment sizing |
 | 20 | `DNA cuts` | 879 B | Restriction cut-site helper |
-```[cite: 4, 10]
-
-6. Go to `[https://github.com/kuber5895](https://github.com/kuber5895)`, click **Customize your pins**, pin `Kuber-s-project`, and put `[https://github.com/kuber5895](https://github.com/kuber5895)` on the CV[cite: 2, 3].
